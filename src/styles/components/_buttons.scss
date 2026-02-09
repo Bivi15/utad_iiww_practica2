@@ -1,0 +1,51 @@
+@use "../abstracts/variables" as *;
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0.65rem 1.5rem;
+    border-radius: $radius;
+    font-weight: 600;
+    font-size: 0.95rem;
+
+    cursor: pointer;
+    border: none;
+    text-decoration: none;
+
+    transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary, .btn-success{
+    background-color: $primary;
+    color: white;
+    box-shadow: $shadow-sm;
+
+    &:hover {
+        background-color: $primary-dark;
+        transform: translateY(-2px);
+        box-shadow: $shadow-md;
+    }
+}
+
+.btn-secondary{
+    background-color: white;
+    color: $primary;
+    border: 2px solid $primary;
+
+    &:hover {
+        background-color: $primary;
+        color: white;
+    }
+}
+
+.btn-ghost {
+    background: transparent;
+    color: $primary;
+    padding: 0.5rem 1rem;
+
+    &hover {
+        background-color: rgba(79, 70, 229, 0.1);
+    }
+}

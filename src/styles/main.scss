@@ -1,0 +1,170 @@
+@use "abstracts/variables" as *;
+@use "base/base";
+@use "layout/header";
+@use "layout/footer";
+@use "components/buttons";
+@use "components/cards";
+@use "components/forms";
+
+h1, h2, h3, p.lead {
+    text-align: center;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+
+.grid-4 {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+form {
+    width: 100%;
+}
+
+form button {
+    align-self: center;
+    width: auto;
+}
+
+/* PRECIOS */
+#precios {
+    text-align: center;
+}
+
+.plans-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    align-items: stretch;
+
+    @media (max-width: $tablet) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.plan-caracteristicas {
+    text-align: left;
+}
+
+.card.plan footer {
+    background: transparent;
+    padding: 0;
+    margin-top: 1.5rem;
+}
+
+/* CARRITO */
+#carrito {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#carrito article {
+    margin-bottom: 2rem;
+}
+
+#carrito form {
+    max-width: 200px;
+    margin: 0 auto;
+}
+
+.total-compra {
+    margin: 2rem 0;
+    font-size: 1.2rem;
+}
+
+/* ENVIO / FACTURACION */
+#facturacion {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#facturacion form {
+    margin-top: 2rem;
+}
+
+#facturacion fieldset {
+    border: 1px solid $border;
+    border-radius: $radius;
+    padding: 1.5rem;
+}
+
+/* LOGIN */
+#login {
+    max-width: 420px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.checkbox {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* REGISTRO */
+#registro {
+    max-width: 480px;
+}
+
+/* PAGO */
+#pago {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+#pago form {
+    margin-top: 2rem;
+}
+
+.resumen-pedido {
+    margin-bottom: 2rem;
+}
+
+/* USUARIO */
+#info-usuario {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.usuario-datos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+
+    @media (max-width: $mobile) {
+        flex-direction: column;
+    }
+}
+
+.foto-perfil img{
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid $primary;
+}
+
+.info-texto {
+    text-align: left;
+
+    @media (max-width: $mobile) {
+        text-align: center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}

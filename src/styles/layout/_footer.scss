@@ -1,0 +1,29 @@
+@use "../abstracts/variables" as *;
+
+footer {
+    background-color: #111827;
+    color: #d1d5db;
+    margin-top: 4rem;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    ul {
+        list-style: none;
+        display: flex;
+        gap: 1rem;
+        padding: 0;
+        margin: 0;
+    }
+
+    li:hover {
+        color: white;
+        cursor: pointer;
+    }
+}

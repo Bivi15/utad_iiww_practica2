@@ -1,0 +1,42 @@
+@use "../abstracts/variables" as *;
+
+header {
+    background-color: white;
+    border-bottom: 1px solid $border;
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0.75rem 1.5rem;
+}
+
+.nav-list {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-list a {
+    font-weight: 500;
+    color: $text;
+    transition: color 0.25s eaase, box-shadow 0.25s ease;
+
+    &:hover {
+        color: $primary;
+        box-shadow: $shadow-md;
+    } 
+}
+
+
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
